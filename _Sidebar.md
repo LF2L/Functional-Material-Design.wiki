@@ -2,7 +2,11 @@
 ## [Home](https://github.com/LF2L/Functional-Material-Design/wiki)
 
 1. [General Ressources](https://github.com/LF2L/Functional-Material-Design/wiki/General-Ressources)
-  1
+  1. [How to use Github]()
+  2. [LF2L Ressources]()
+    1. [Machines]()
+    1. [Experts]()
+
 2. [Intrinsic Material Properties]( ) 
     1. [Ressources]( ) 
     2. [Presentation]( ) 
@@ -21,7 +25,7 @@
     4. [Feedback]( ) 
 
 5. [Recyclability]()
-   1.[Ressources]( ) 
-   2.[Presentation]( ) 
-   3.[Video]( ) 
-   4.[Feedback]( ) 
+   1. [Ressources]( ) 
+   2. [Presentation]( ) 
+   3. [Video]( ) 
+   4. [Feedback]( ) 
