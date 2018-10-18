@@ -3,8 +3,8 @@
 
 
 ## Seance 1
-Goal at the END
-> To understandt the subject
+**Goal at the END**
+> **To understandt the subject**
 
 | Time          | Goal              | Goal |
 |---------------|-------------------|--------|
