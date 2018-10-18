@@ -4,9 +4,10 @@
 1. [General Ressources](https://github.com/LF2L/Functional-Material-Design/wiki/General-Ressources)
    1. [Skills Evaluation](https://github.com/LF2L/Functional-Material-Design/wiki/Skills-Evaluation)
    1. [How to use Github]()
-   2. [LF2L Ressources]()
+   1. [Technical Ressources]()
+   1. [LF2L Ressources]()
       1. [Machines]()
-      2. [Experts]()
+      1. [Experts]()
 
 2. [Intrinsic Material Properties]( ) 
     1. [Ressources]( ) 
