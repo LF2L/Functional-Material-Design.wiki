@@ -3,8 +3,10 @@
 
 
 ## Seance 1
+Goal at the END
+> To understandt the subject
 
-| Time          | Goal              | source |
+| Time          | Goal              | Goal |
 |---------------|-------------------|--------|
 | 14:00 - 14:15 |  Introduction to  | link   |
 |               |                   |        |
