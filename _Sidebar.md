@@ -21,7 +21,7 @@
     4. [Feedback]( ) 
 
 5. [Recyclability]()
-   1. [Ressources]( ) 
-    2. [Presentation]( ) 
-     3. [Video]( ) 
-      4. [Feedback]( ) 
+   1.[Ressources]( ) 
+   2.[Presentation]( ) 
+   3.[Video]( ) 
+   4.[Feedback]( ) 
