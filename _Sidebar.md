@@ -13,6 +13,8 @@
     1. [Ressources]( ) 
     2. [Presentation]( ) 
     3. [Video]( ) 
+    4. [Tutorial Machine/]() 
+
     4. [Feedback]( ) 
 3. [Structural Properties]()
     1. [Ressources]( ) 
