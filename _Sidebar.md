@@ -1,8 +1,3 @@
-- Talk to Luke about his father
-
-    * Skip the part where I leave him for dead
-
-    - Don't mention the youngling "thing"
 
 
 ## [Home](https://github.com/LF2L/Functional-Material-Design/wiki)
