@@ -6,14 +6,14 @@
 **Goal at the END**
 > **To understandt the subject**
 
-| Time          | Main issue        | Location | Expected report
-|---------------|-------------------|--------|
-| 14:00 - 14:15 |  Introduction     | LivingLab  | None
-| 14:15 - 14:30 |   Groups constitution and individual introduction                |   LivingLab     | None
-| 14:30 - 15:30              |  Subject and terms questioning                  |  LivingLab      | 
-| 15:30 - 15:45 |  Coffee Break                |        |
+| Time          | Main issue        | Location | Expected report|
+|---------------|-------------------|--------|--------|
+| 14:00 - 14:15 |  Introduction     | LivingLab  | None|
+| 14:15 - 14:30 |   Groups constitution and individual introduction                |   LivingLab     | None|
+| 14:30 - 15:30              |  Subject and terms questioning                  |  LivingLab      |None |
+| 15:30 - 15:45 |  Coffee Break                |        ||
 
-| 14:30 - 15:30              |  Subject and terms questioning                  |  LivingLab      |
+| 14:30 - 15:30              |  Subject and terms questioning                  |  LivingLab      ||
 
 
 
