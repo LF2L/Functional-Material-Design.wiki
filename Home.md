@@ -10,7 +10,7 @@
 |---------------|-------------------|--------|--------|
 | 14:00 - 14:15 |  Introduction     | LivingLab  | None|
 | 14:15 - 14:30 |   Groups constitution and individual introduction                |   LivingLab     | None|
-| 14:30 - 15:30              |  Subject and terms questioning ##   aa                |  LivingLab      |None |
+| 14:30 - 15:30              |  Subject and terms questioning * a               |  LivingLab      |None |
 
 | 15:30 - 15:45 |  Coffee Break                |        ||
 | 14:30 - 15:30              |  Subject and terms questioning                  |  LivingLab      ||
