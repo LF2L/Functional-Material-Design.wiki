@@ -16,10 +16,9 @@
 | 14:30 - 15:30              |  Subject and terms questioning                  |  LivingLab      ||
 - First analysis : Subject definition form, important terms clarification.
 
-
 ## Seance 2
   Not released yet
-
 ## Seance 3
   Not released yet
 ## Seance 4
+  Not released yet
