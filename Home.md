@@ -4,7 +4,8 @@
 
 ## Seance 1
 **Goal at the END**
-> **To understandt the subject**
+> **To understand the subject**
+
 
 | Time          | Main issue        | Location | Expected report|
 |---------------|-------------------|--------|--------|
