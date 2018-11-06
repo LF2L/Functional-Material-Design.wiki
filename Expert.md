@@ -5,12 +5,20 @@
 <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200"/>
 </p>
 
-[[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Fabio.jpg]]
-[[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg]]
 # lasercutting
-[[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GD.jpg]]
-[[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg]]
+<p float="left">
+<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GD.jpg" width="200"/>
+<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200"/>
+</p>
+
 # arduino and electronics hardware
-[[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GA.jpg]]
+<p float="left">
+<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GA.jpg" width="200"/>
+<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200"/>
+</p>
+
 # design
-[[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GD.jpg]]
+<p float="left">
+<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GD.jpg" width="200"/>
+</p>
+
