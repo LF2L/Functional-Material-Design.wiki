@@ -15,7 +15,7 @@
 | 15:20 - 15:35 |  Coffee Break                |        ||
 | 15:35 - 16:25              |  Groups brainstorming                  |  LivingLab + FabLab      | Free|
 | 16:25 - 16:35              |  Convergence phase                  |  LivingLab      | Free|
-| 16:35 - 17:00              |  Ghithub schedule and forms completion                  |  LivingLab      | Projects completion|
+| 16:35 - 17:00              |  Github schedule and forms completion                  |  LivingLab      | Projects completion|
 
 
 ## Seance 2
