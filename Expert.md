@@ -1,5 +1,5 @@
 # 3d printing
-<p float="left">
+
 <figure>
   <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Fabio.jpg" width="200" alt=""/>
   <figcaption>Fabio Cruz.</figcaption>
@@ -9,7 +9,7 @@
   <figcaption>Benjamin Enneser-Serville</figcaption>
 </figure>
 
-</p>
+
 
 
 # lasercutting
