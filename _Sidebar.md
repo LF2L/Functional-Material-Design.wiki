@@ -7,7 +7,7 @@
    1. [How to use Github](https://github.com/LF2L/Functional-Material-Design/wiki/How-to-use-Github)
    1. [Technical Ressources](https://github.com/LF2L/Functional-Material-Design/wiki/Technical-Ressources)
    1. [LF2L Ressources]()
-      1. [Machines]()
+      1. [Machines](https://github.com/LF2L/Functional-Material-Design/wiki/_new)
       1. [Experts](https://github.com/LF2L/Functional-Material-Design/wiki/Expert)
       1. [Tutorial Example](https://github.com/LF2L/Functional-Material-Design/wiki/Tutorial-Example)
 
