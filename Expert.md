@@ -1,30 +1,23 @@
 # 3d printing
-
-<figure>
-  <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Fabio.jpg" width="200" alt=""/>
-  <figcaption>Fabio Cruz.</figcaption>
-</figure>
-<figure>
-  <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200" alt=""/>
-  <figcaption>Benjamin Enneser-Serville</figcaption>
-</figure>
+<p float="left">
+<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Fabio.jpg" width="200"/>
+<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200"/>
+</p>
 
 
-
-
-# lasercutting
+# Lasercutting
 <p float="left">
 <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GD.jpg" width="200"/>
 <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200"/>
 </p>
 
-# arduino and electronics hardware
+# Arduino and electronics hardware
 <p float="left">
 <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GA.jpg" width="200"/>
 <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200"/>
 </p>
 
-# design
+# Design
 <p float="left">
 <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GD.jpg" width="200"/>
 </p>
