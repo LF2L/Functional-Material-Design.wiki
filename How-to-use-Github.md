@@ -11,4 +11,4 @@
 
 
 
-**Do not hesitate to add links, videos that you considered **
+**Do not hesitate to add links, videos that you considered**
