@@ -1,16 +1,15 @@
 # 3d printing
 <p float="left">
-<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Fabio.jpg" width="200"/>
-<em>Fabio Cruz</em>
-<img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200"/>
-<em>Benjamin Enneser-Serville</em>
-</p>
-
 <figure>
-  <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Fabio.jpg" alt="my alt text"/>
-  <figcaption>This is my caption text.</figcaption>
+  <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Fabio.jpg" width="200" alt=""/>
+  <figcaption>Fabio Cruz.</figcaption>
+</figure>
+<figure>
+  <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/Benjamin.jpg" width="200" alt=""/>
+  <figcaption>Benjamin Enneser-Serville</figcaption>
 </figure>
 
+</p>
 
 
 # lasercutting
