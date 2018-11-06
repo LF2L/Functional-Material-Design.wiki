@@ -12,7 +12,6 @@
 | 14:00 - 14:15 |  Introduction     | LivingLab  | None|
 | 14:15 - 14:30 |   Groups constitution and individual introduction                |   LivingLab     | None|
 | 14:30 - 15:20              |  Subject and terms questioning important terms clarification.           |  LivingLab      |Subject definition form |
-
 | 15:20 - 15:35 |  Coffee Break                |        ||
 | 15:35 - 16:25              |  Groups brainstorming                  |  LivingLab + FabLab      | Free|
 | 16:25 - 16:35              |  Convergence phase                  |  LivingLab      | Free|
