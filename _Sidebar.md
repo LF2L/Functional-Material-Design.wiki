@@ -5,7 +5,7 @@
 1. [General Ressources](https://github.com/LF2L/Functional-Material-Design/wiki/General-Ressources)
       1. [Machines at LF2L](https://github.com/LF2L/Functional-Material-Design/wiki/Machines)
 
-2. [Intrinsic Material Properties]( ) 
-3. [Structural Properties]()
+2. [Intrinsic Material Properties](https://github.com/LF2L/Functional-Material-Design/wiki/Intrinsic-Material-Properties) 
+3. [Structural Properties](https://github.com/LF2L/Functional-Material-Design/wiki/Structural-Properties)
 4. [Electronic Added Properties and Control]()
 5. [Recyclability & Reuse]()
