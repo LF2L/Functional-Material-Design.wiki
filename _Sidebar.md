@@ -3,13 +3,7 @@
 ## [Home](https://github.com/LF2L/Functional-Material-Design/wiki)
 
 1. [General Ressources](https://github.com/LF2L/Functional-Material-Design/wiki/General-Ressources)
-   1. [Skills Evaluation](https://github.com/LF2L/Functional-Material-Design/wiki/Skills-Evaluation)
-   1. [How to use Github](https://github.com/LF2L/Functional-Material-Design/wiki/How-to-use-Github)
-   1. [Technical Ressources](https://github.com/LF2L/Functional-Material-Design/wiki/Technical-Ressources)
-   1. [LF2L Ressources]()
-      1. [Machines](https://github.com/LF2L/Functional-Material-Design/wiki/Machines)
-      1. [Experts](https://github.com/LF2L/Functional-Material-Design/wiki/Expert)
-      1. [Tutorial Example](https://github.com/LF2L/Functional-Material-Design/wiki/Tutorial-Example)
+      1. [Machines at LF2L](https://github.com/LF2L/Functional-Material-Design/wiki/Machines)
 
 2. [Intrinsic Material Properties]( ) 
     1. [Ressources]( ) 
