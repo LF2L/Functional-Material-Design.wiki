@@ -57,7 +57,9 @@ Some introductory links for Github
 </p>
 
 ## Example of Tutorial
-Main section to consider in the tutorial (<span style="color:orange;"> work in progress Nov.08/2018 to be validated soo</span>) are:
+Main section to consider in the tutorial are:
+> **Work in progress Nov.08/2018 to be validated soon**
+
 - `Materials`: 
 - `Protocol`: 
 - `Software`: 
