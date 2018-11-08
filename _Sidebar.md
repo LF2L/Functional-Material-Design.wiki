@@ -9,4 +9,4 @@
 3. [Structural Properties](https://github.com/LF2L/Functional-Material-Design/wiki/Structural-Properties)
 4. [Electronic Added Properties and Control](https://github.com/LF2L/Functional-Material-Design/wiki/Electronic-Added-Properties)
 5. [Recyclability & Reuse](https://github.com/LF2L/Functional-Material-Design/wiki/Recyclability-&-Reuse)
-   1. [Photos Holipresse](https://github.com/LF2L/Functional-Material-Design/wiki/Machines)
+   1. [Photos Holipresse](https://github.com/LF2L/Functional-Material-Design/wiki/Holipresse)
