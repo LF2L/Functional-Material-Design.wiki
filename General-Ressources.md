@@ -56,5 +56,13 @@ Some introductory links for Github
 <img src="https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/6-info/equipe/GD.jpg" width="200"/>
 </p>
 
+## Example of Tutorial
+Main section to consider in the tutorial (<span style="color:orange;"> work in progress Nov.08/2018 to be validated soo</span>) are:
+- `Materials`: 
+- `Protocol`: 
+- `Software`: 
+- `tips`: 
+- `Maintenance`: 
+
 
 
