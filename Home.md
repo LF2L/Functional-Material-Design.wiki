@@ -2,8 +2,8 @@
 ## IDEAS Master at ENSGSI
 
 
+![](https://github.com/LF2L/Functional-Material-Design/blob/master/2-Intrinsic-Material-Properties/figures/fig-%23.jpg)
 
-![](https://github.com/LF2L/Functional-Material-Design/wiki/Ressources---structural)
 
 ## Seance 1
 **Goal at the END**
