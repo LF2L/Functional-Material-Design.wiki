@@ -10,7 +10,7 @@
 
 ## Bibliography / Webography
 
-
+![](https://github.com/LF2L/Functional-Material-Design/blob/master/3-Structural-Properties/figures/fig-%23.jpg)
 
 ***
 
