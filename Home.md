@@ -2,6 +2,9 @@
 ## IDEAS Master at ENSGSI
 
 
+
+![](https://github.com/LF2L/Functional-Material-Design/wiki/Ressources---structural)
+
 ## Seance 1
 **Goal at the END**
 > **To understand the subject**
