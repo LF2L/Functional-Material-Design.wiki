@@ -17,6 +17,11 @@
 - [Evolution des materiaux](https://curien-uneviepourlascience.cnes.fr/sites/default/files/drupal/201611/default/hc_ccm-nouveaux-materiaux-16111988.pdf)
 
 
+
+### This is a test for putting a image from the your `figures` folder
+
+![](https://github.com/LF2L/Functional-Material-Design/blob/master/2-Intrinsic-Material-Properties/figures/fig-test.jpg)
+
 ***
 
 # Final Documents
