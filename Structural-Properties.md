@@ -3,10 +3,11 @@
 ### Team
 | Name            | Background          | 
 |-----------------|---------------------|
-| e.g: James Bond | Engineer? Designer? |
-|                 |                     |
-|                 |                     |
-|                 |                     |
+| Ali El Akroud   |Ingenieur mecanique et materiaux            |
+| Jardel Batista  | Génie Industriel (Production mécanique)   |
+| Margaux Stentz  |                     |
+| Natalia Camargo | Business (marketing)                    |
+| Rabhi Soraya    |Génie mécanique et productique |
 
 ## Bibliography / Webography
 
