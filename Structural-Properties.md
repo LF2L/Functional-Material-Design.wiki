@@ -1,13 +1,14 @@
 ## Presentation of the Subject
 
 ### Team
-| Name            | Background          | 
-|-----------------|---------------------|
-| Ali El Akroud   |Ingenieur mécanique et materiaux            |
-| Jardel Batista  | Génie Industriel (Production mécanique)   |
-| Margaux Stentz  |                     |
-| Natalia Camargo | Business (marketing)                    |
-| Rabhi Soraya    |Génie mécanique et productique |
+| Name            | Background                         | User name Github |
+|-----------------|------------------------------------|------------------|
+| Ali El Akroud   | Mechanical and Material Engineer   |                  |
+| Jardel Batista  | Industrial Engineer                |                  |
+| Margaux Stentz  |                                    |                  |
+| Natalia Camargo | Business (marketing)               |                  |
+| Rabhi Soraya    | Mechanical and Production Engineer |                  |
+
 
 ## Bibliography / Webography
 
