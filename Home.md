@@ -19,7 +19,19 @@
 
 
 ## Seance 2
-  Not released yet
+**Goal at the END**
+> **Choose an object and start the elaboration**
+
+
+| Time          | Main issue        | Location | Expected report|
+|---------------|-------------------|--------|--------|
+| 14:00 - 14:10 |  Introduction briefgroups presentation    | LivingLab  | None|
+| 14:10 - 15:00 |   Groups brainstorming                  |  LivingLab + FabLab      | Free|
+| 15:00 - 15:20 |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
+| 15:20 - 15:35 |  Coffee Break                |        ||
+| 15:35 - 16:45              |  CAD and skills                  |  LivingLab + FabLab      | Free|
+| 16:45 - 17:00              |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
+
 ## Seance 3
   Not released yet
 ## Seance 4
