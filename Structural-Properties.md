@@ -3,7 +3,7 @@
 ### Team
 | Name            | Background          | 
 |-----------------|---------------------|
-| Ali El Akroud   |Ingenieur mecanique et materiaux            |
+| Ali El Akroud   |Ingenieur mécanique et materiaux            |
 | Jardel Batista  | Génie Industriel (Production mécanique)   |
 | Margaux Stentz  |                     |
 | Natalia Camargo | Business (marketing)                    |
