@@ -3,7 +3,7 @@
 ### Team
 | Name            | Background          | 
 |-----------------|---------------------|
-| e.g: James Bond | Engineer? Designer? |
+|                 |                     |
 |                 |                     |
 |                 |                     |
 |                 |                     |
@@ -15,6 +15,6 @@
 ***
 
 # Final Documents
-## Video
+## Videos
 ## Tutorial Machine
 
