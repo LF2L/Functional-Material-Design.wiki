@@ -12,7 +12,7 @@ In the next link you can find the questionnary:
 Some introductory links for Github
 - [Introduction to Github](https://guides.github.com/)
 - For writing on the Wiki [See the Markdown Tutorial](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- Tables Generator: [https://www.tablesgenerator.com/](https://www.tablesgenerator.com/)
+- Tables Generator for Wiki: [https://www.tablesgenerator.com/](https://www.tablesgenerator.com/)
 
 ### Videos 
 - Introduction to Wiki Github
