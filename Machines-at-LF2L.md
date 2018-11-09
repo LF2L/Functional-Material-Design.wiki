@@ -4,7 +4,7 @@ However, they can be (hopefully) improved by you
 
 ### How to make tuturials?
 
-Somme tools proposed by us to make:
+Some tools proposed by us to make:
 - [Screenpresso](http://www.screenpresso.fr/)
 
 
