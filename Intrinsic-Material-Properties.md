@@ -1,12 +1,14 @@
 ## Presentation of the Subject
 
 ### Team
-| Name            | Background          | 
-|-----------------|---------------------|
-| e.g: James Bond | Engineer? Designer? |
-|                 |                     |
-|                 |                     |
-|                 |                     |
+| Name             | Background          | User name Github   |
+|----------------- |---------------------|-------------       |
+| Laura Passone    | Engineer Industriel | @laurapassone      |
+| Soledad Gili     | Engineer Industriel | @soledadarg        |
+| Fatouma Abdi     | Designer Graphic    | @fatouma17         |
+| Gabriel Masalskas| Engineer Industriel | @GMasalskas        |
+| Arthur Alexandre | Engineer Industriel | @ArthurAlexandre10 |
+| Felipe Florez    | Designer            | @dfelipef          |
 
 ## Bibliography / Webography
 
