@@ -4,6 +4,10 @@
 In the next link you can find the questionnary:
 - [Google Forms Questionnary](https://goo.gl/forms/Nlf7d2QwiIa8exRs2 )
 
+### End of course skills Evaluation
+In the next link you can find the questionnary:
+- [Google Forms Questionnary]( )
+
 ## How to Use Github
 Some introductory links for Github
 - [Introduction to Github](https://guides.github.com/)
