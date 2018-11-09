@@ -10,8 +10,10 @@ Some tools proposed by us to make:
 
 ### Laser cut
 
-<a href="https://github.com/LF2L/LF2L-Tutorial/wiki/Tutorial-for-Laser-Cut">[![Tutorial](https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image.png)]</a>
-<a href="https://github.com/LF2L/LF2L-Tutorial/wiki/Tutorial-for-Laser-Cut">Click Here</a>
+<a href="https://github.com/LF2L/LF2L-Tutorial/wiki/Tutorial-for-Laser-Cut">[![Tutorial](https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image.png)]
+</a>
+
+<a href="https://github.com/LF2L/LF2L-Tutorial/wiki/Tutorial-for-Laser-Cut">Link for the tutorial</a>
 
 
 
