@@ -12,6 +12,11 @@
 
 
 
+### This is a test for putting a image from the your `figures` folder
+
+![](https://github.com/LF2L/Functional-Material-Design/blob/master/5-Recyclability-Reuse/figures/fig-1.jpg)
+![](https://github.com/LF2L/Functional-Material-Design/blob/master/5-Recyclability-Reuse/figures/fig-2.jpg)
+
 ***
 
 # Final Documents
