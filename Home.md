@@ -25,7 +25,7 @@
 
 | Time          | Main issue        | Location | Expected report|
 |---------------|-------------------|--------|--------|
-| 14:00 - 14:10 |  Introduction briefgroups presentation    | LivingLab  | None|
+| 14:00 - 14:10 |  Introduction brief groups presentation    | LivingLab  | None|
 | 14:10 - 15:00 |   Groups brainstorming                  |  LivingLab + FabLab      | Free|
 | 15:00 - 15:20 |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
 | 15:20 - 15:35 |  Coffee Break                |        ||
