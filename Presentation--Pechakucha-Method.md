@@ -15,5 +15,5 @@ PechaKucha 20x20 is a simple presentation format where you show 20 images, each 
 
 ### Bibliography
 Some reference to understand
-
+- [PechaKucha from Wikipedia](https://en.wikipedia.org/wiki/PechaKucha)
 - [PechaKucha 20X20 and the power of constraints](https://medium.com/@darmenab/pechakucha-20x20-and-the-power-of-constraints-f41f8745688)
