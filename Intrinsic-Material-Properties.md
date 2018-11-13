@@ -11,7 +11,6 @@
 | Felipe Florez    | Designer            | @dfelipef          |
 
 ---
-
 ## Historic
 
 ## Short Definition
@@ -23,6 +22,7 @@
 ## To remember
 
 
+---
 ## Bibliography / Webography
 
 - [Histoire des materiaux](http://documents.irevues.inist.fr/bitstream/handle/2042/33878/ANM_2002_159.pdf?sequence=1)
