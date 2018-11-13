@@ -6,7 +6,11 @@
   </a>
 </p>
 
-https://www.pechakucha.org/
+
+### What is PechaKucha 20x20?
+PechaKucha 20x20 is a simple presentation format where you show 20 images, each for 20 seconds. The images advance automatically and you talk along to the images.
+
+- Additional info: https://www.pechakucha.org/
 
 
 ### Bibliography
