@@ -7,3 +7,9 @@
 </p>
 
 https://www.pechakucha.org/
+
+
+### Bibliography
+Some reference to understand
+
+- [PechaKucha 20X20 and the power of constraints](https://medium.com/@darmenab/pechakucha-20x20-and-the-power-of-constraints-f41f8745688)
