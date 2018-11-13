@@ -9,6 +9,19 @@
 | Natalia Camargo | Business (marketing)               |                  |
 | Rabhi Soraya    | Mechanical and Production Engineer |                  |
 
+---
+## Historic
+
+## Short Definition
+
+## Different important relative notions
+
+## Sketch
+
+## To remember
+
+
+---
 
 ## Bibliography / Webography
 
