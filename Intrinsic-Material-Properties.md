@@ -10,8 +10,19 @@
 | Arthur Alexandre | Engineer Industriel | @ArthurAlexandre10 |
 | Felipe Florez    | Designer            | @dfelipef          |
 
-## Bibliography / Webography
 
+## Historic
+
+## Short Definition
+
+## Different important relative notions
+
+## Sketch
+
+## To remember
+
+
+## Bibliography / Webography
 
 - [Histoire des materiaux](http://documents.irevues.inist.fr/bitstream/handle/2042/33878/ANM_2002_159.pdf?sequence=1)
 - [Evolution des materiaux](https://curien-uneviepourlascience.cnes.fr/sites/default/files/drupal/201611/default/hc_ccm-nouveaux-materiaux-16111988.pdf)
