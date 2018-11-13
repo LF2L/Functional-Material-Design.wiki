@@ -33,6 +33,13 @@
 | 16:45 - 17:00              |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
 
 ## Seance 3
-  Not released yet
+  
+| Time          | Main issue        | Location | Expected report|
+|---------------|-------------------|--------|--------|
+| 14:00 - 15:20 |  Groups object creation    | LivingLab + FabLab  | None|
+| 15:20 - 15:35 |  Coffee Break              |        ||
+| 15:35 - 16:30 |  Groups object creation    | LivingLab + FabLab  | None|
+| 16:30 - 17:00 |  Groups Fusion             |  LivingLab      | Projects completion|  
+
 ## Seance 4
   Not released yet
