@@ -8,6 +8,22 @@
 |                 |                     |
 |                 |                     |
 
+
+---
+## Historic
+
+## Short Definition
+
+## Different important relative notions
+
+## Sketch
+
+## To remember
+
+
+---
+
+
 ## Bibliography / Webography
 
 
