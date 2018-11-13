@@ -10,6 +10,7 @@
 | Arthur Alexandre | Engineer Industriel | @ArthurAlexandre10 |
 | Felipe Florez    | Designer            | @dfelipef          |
 
+---
 
 ## Historic
 
