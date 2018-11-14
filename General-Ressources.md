@@ -1,12 +1,14 @@
-## General Ressources
+## Initial skills Evaluation
 
-### Initial skills Evaluation
 In the next link you can find the questionnary:
 - [Google Forms Questionnary](https://goo.gl/forms/Nlf7d2QwiIa8exRs2 )
 
-### End of course skills Evaluation
+## End of course skills Evaluation
 In the next link you can find the questionnary:
 - [Google Forms Questionnary]( )
+
+
+***
 
 ## Technical documents/Info 
 
