@@ -32,9 +32,11 @@ Propriétés intrinsèques est une quantité physique dont la valeur ne dépend 
 ## Sketch
 
 ![Dans le schéma on peut voir comme la propriété du matériel par rapport à la densité joue un rôle important dans la profondeur auquel il peut arriver.](http://www.brasilescola.com/upload/conteudo/images/vista-um-iceberg-flutuando-no-oceano-510299f80db2e.jpg)
+
 Dans le schéma on peut voir comme la propriété du matériel par rapport à la densité joue un rôle important dans la profondeur auquel il peut arriver.
 
 ![La résistance d'un matériau est sa capacité à supporter sans faillir une contrainte qui lui est appliquée. La contrainte appliquée peut être un étirement, une compression ou un cisaillement.](http://tpeconstruction.e-monsite.com/medias/images/capture.d...ecran.2014-03-12.a.21.38.08.png)
+
 La résistance d'un matériau est sa capacité à supporter sans faillir une contrainte qui lui est appliquée. La contrainte appliquée peut être un étirement, une compression ou un cisaillement.
 
 
