@@ -63,5 +63,7 @@ Examples : Potentiel chimique, couleur, concentration, densité, perméabilité 
 
 # Final Documents
 ## Video
-## Tutorial Machine
 
+https://www.youtube.com/watch?v=klALEcy7GUo
+
+## Tutorial Machine
