@@ -11,6 +11,9 @@
 ---
 ## Historic
 
+Un bref historique de l’électronique nous permet de mieux situer et de mieux comprendre le sujet.
+
+
 ## Short Definition
 
 Les propriétés électroniques sont très souvent reliées aux matériaux. Elles sont identifiables par
