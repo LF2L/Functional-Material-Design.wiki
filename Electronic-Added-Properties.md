@@ -1,14 +1,13 @@
 ## Presentation of the Subject
 
 ### Team
-| Name            | Background          | 
-|-----------------|---------------------|
-| e.g: James Bond | Engineer? Designer? |
-|                 |                     |
-|                 |                     |
-|                 |                     |
-
-
+| Name            | Background          | User name Github |
+|-----------------|---------------------|------------------|
+|CHEMPAUX Camille | Designer            | @Camillisme      |
+|OUKICHA Najwa    | Mécanique           |@Najwaoukicha     |          
+|CARDENAS Diana   | Engineer MSC. Gestion|@dianamakc       |
+|BRENELLI Thomas  | Industrial Eng.     |@thomasbrenelli   |
+|SILVA Alejo      | Industrial Eng.     |@Bendit0r    |
 ---
 ## Historic
 
