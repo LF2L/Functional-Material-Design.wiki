@@ -3,12 +3,7 @@
 ### Team
 | Name             | Background          | User name Github   |
 |----------------- |---------------------|-------------       |
-|     | Engineer Industriel |       |
-|     | Engineer Industriel |       |
-|     |                     |       |
-|     | Engineer Industriel |       |
-|     | Engineer Industriel |       |
-|     |                     |       |
+
 
 ---
 ## Historic
