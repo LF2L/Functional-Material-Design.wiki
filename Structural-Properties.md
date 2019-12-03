@@ -11,6 +11,7 @@ loic   |      design et materiaux            |   loicbrechbill
 ---
 ## Historic
 
+Avec la recherche de matériaux pour des applications de haute technologie, la modification strucuture a permis d'obtenir des matériaux plus performant notamment avec les nouvelles techniques de production ; Matériaux composite , Fabrication aditives. 
 
 ## Short Definition
 
