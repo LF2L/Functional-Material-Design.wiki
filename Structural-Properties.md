@@ -3,7 +3,10 @@
 ### Team
 | Name            | Background                         | User name Github |
 |-----------------|------------------------------------|------------------|
-LOIC   brechbill  |      design et materiaux            |   loicbrechbill
+Gina  | Design industriel  |
+Zeineb  | Designer  |
+loic   |      design et materiaux            |   loicbrechbill
+
 
 ---
 ## Historic
