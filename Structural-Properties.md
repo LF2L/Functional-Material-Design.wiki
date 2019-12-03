@@ -11,7 +11,11 @@ loic   |      design et materiaux            |   loicbrechbill
 ---
 ## Historic
 
+
 ## Short Definition
+
+Les matériaux avec des propriétés structurelles ont des formes architecturals permettant de modifier les propriétés physiques par rapport au matériau initial.
+
 
 ## Different important relative notions
 
