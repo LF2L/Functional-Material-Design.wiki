@@ -11,7 +11,7 @@ loic   |      design et materiaux            |   loicbrechbill
 ---
 ## Historic
 Les matériaux utilisant des propriétés structurelle existent depuis des siècles, notamment avec les briques de constructions creuses qui permettent d'avoir une bonne résistance, isolation et légèreté.
-Avec la recherche de matériaux pour des applications de haute technologie, la modification strucuture a permis d'obtenir des matériaux plus performant notamment avec les nouvelles techniques de production ; Matériaux composite , Fabrication aditives. 
+Avec la recherche de matériaux pour des applications de haute technologie, la modification strucuture a permis d'obtenir des matériaux plus performant notamment avec les nouvelles techniques de production ; Matériaux composite , Fabrication aditives...
 
 ## Short Definition
 
@@ -27,6 +27,9 @@ Il existe plusieurs types de modification structurelles. Leurs propriétés est 
 ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/f849b7e3524b19530378264f17be0f9e/large.png)
 
 ## To remember
+
+Les matériaux structurés ont des géométries non creuse
+Ils permettent des propriétés physiques différentes.
 
 
 ---
