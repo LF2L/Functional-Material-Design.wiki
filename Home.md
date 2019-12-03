@@ -25,12 +25,12 @@
 
 | Time          | Main issue        | Location | Expected report|
 |---------------|-------------------|--------|--------|
-| 14:00 - 14:10 |  Introduction brief groups presentation    | LivingLab  | None|
-| 14:10 - 15:00 |   Groups brainstorming                  |  LivingLab + FabLab      | Free|
-| 15:00 - 15:20 |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
-| 15:20 - 15:35 |  Coffee Break                |        ||
-| 15:35 - 16:45              |  CAD and skills                  |  LivingLab + FabLab      | Free|
-| 16:45 - 17:00              |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
+| 09:30 - 09:40 |  Introduction brief groups presentation    | LivingLab  | None|
+| 09:40 - 10:00 |   Groups brainstorming                  |  LivingLab + FabLab      | Free|
+| 10:00 - 10:20 |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
+| 10:20 - 10:35 |  Coffee Break                |        ||
+| 10:35 - 11:45 |  CAD and skills                  |  LivingLab + FabLab      | Free|
+| 11:45 - 12:00 |  Github schedule and forms completion                  |  LivingLab      | Projects completion|  
 
 ## Seance 3
   
