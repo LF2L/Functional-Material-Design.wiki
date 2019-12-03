@@ -3,11 +3,7 @@
 ### Team
 | Name            | Background                         | User name Github |
 |-----------------|------------------------------------|------------------|
-| Ali El Akroud   | Mechanical and Material Engineer   |                  |
-| Jardel Batista  | Industrial Engineer                |                  |
-| Margaux Stentz  | Design packaging                                   |                  |
-| Natalia Camargo | Business (marketing)               |                  |
-| Rabhi Soraya    | Mechanical and Production Engineer |                  |
+
 
 ---
 ## Historic
