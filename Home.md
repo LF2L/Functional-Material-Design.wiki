@@ -18,6 +18,7 @@
 > **Start definition**
 
 | Time          | Main issue        | Location | Expected report|
+|---------------|-------------------|--------|--------|
 | 13:45 - 14:15              |  Groups brainstorming                  |  GSI      | Free|
 | 14:15 - 14:55              |  Convergence phase                  |  GSI      | Free|
 | 14:55 - 15:00              |  Github schedule and forms completion                  |  GSI      | Projects completion|
