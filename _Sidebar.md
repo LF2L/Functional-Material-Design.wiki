@@ -22,3 +22,5 @@
 
 5. [Recyclability & Reuse](https://github.com/LF2L/Functional-Material-Design/wiki/Recyclability-&-Reuse)
    1. [Photos Holipresse](https://github.com/LF2L/Functional-Material-Design/wiki/Holipresse)
+
+4. [Biomimetics and biomimicry](https://github.com/LF2L/Functional-Material-Design/wiki/Biomimetics)
