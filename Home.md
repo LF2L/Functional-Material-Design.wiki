@@ -31,7 +31,6 @@
 
 | Time          | Main issue        | Location | Expected report|
 |---------------|-------------------|--------|--------|
-
 | 13:45 - 14:30 |   Groups brainstorming                  |  GSI      | Free|
 | 14:30 - 15:00 |  Github schedule and forms completion for the methodology                 |  GSI      | Projects completion|  
 
